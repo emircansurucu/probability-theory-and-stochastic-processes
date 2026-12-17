@@ -62,11 +62,11 @@ Modül 14.8 için hocanın araştırma alanındaki makaleler:
 
 ### [Modül 0 — Toolbox (araç kutusu)](00-toolbox/)
 
-- [ ] [0.1 Series ve Taylor/Maclaurin expansion (seriler ve Taylor/Maclaurin açılımı), tek ve iki değişkenli](00-toolbox/0.1-taylor-series/) — *devam ediyor* [H 5 Ara, 19 Ara]
-- [ ] 0.2 Integration tools (integral araçları): Gaussian integral, Gamma function, change of variables (değişken değiştirme) [H 31 Eki]
-- [ ] 0.3 Logarithm (logaritma) ve bit [+]
-- [ ] 0.4 Linear algebra (lineer cebir): eigenvalue (özdeğer), symmetric/Hermitian matrix, positive semi-definite (pozitif yarı tanımlı), SVD [H 21 Kas] [+]
-- [ ] 0.5 Fourier transform (Fourier dönüşümü), convolution (konvolüsyon), Dirac delta [H 17 Eki]
+- [x] [0.1 Series ve Taylor/Maclaurin expansion (seriler ve Taylor/Maclaurin açılımı), tek ve iki değişkenli](00-toolbox/0.1-taylor-series/) [H 5 Ara, 19 Ara]
+- [x] [0.2 Integration tools (integral araçları): Gaussian integral, Gamma function, change of variables (değişken değiştirme)](00-toolbox/0.2-integration-tools/) [H 31 Eki]
+- [x] [0.3 Logarithm (logaritma) ve bit](00-toolbox/0.3-logarithm-and-bit/) [H 10 Eki] [+]
+- [x] [0.4 Linear algebra (lineer cebir): eigenvalue (özdeğer), symmetric/Hermitian matrix, positive semi-definite (pozitif yarı tanımlı), SVD](00-toolbox/0.4-linear-algebra/) [H 21 Kas] [+]
+- [x] [0.5 Fourier transform (Fourier dönüşümü), convolution (konvolüsyon), Dirac delta](00-toolbox/0.5-fourier-convolution-delta/) [H 17 Eki]
 
 ### [Modül 1 — Foundations of probability (olasılığın temeli)](01-foundations-of-probability/)
 

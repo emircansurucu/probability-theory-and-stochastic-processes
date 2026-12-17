@@ -1,8 +1,12 @@
 """0.1 Taylor series — figure generator.
 
-Produces:
-  00-toolbox/0.1-taylor-series/figures/exp_taylor_partial_sums.png
-  00-toolbox/0.1-taylor-series/figures/sin_taylor_animation.gif
+Produces (in 00-toolbox/0.1-taylor-series/figures/):
+  exp_taylor_partial_sums.png        0.1.1  partial sums of e^x
+  sin_taylor_animation.gif           0.1.1  Taylor polynomials of sin x, degrees 1-19
+  binomial_to_poisson.png            0.1.2  Bin(10, 0.3), Bin(50, 0.06) vs Poisson(3)
+  finite_difference_error.png        0.1.3  forward O(h) vs central O(h^2) difference error
+  two_variable_taylor_contours.png   0.1.4  e^x cos y vs its second-order Taylor polynomial
+  quadratic_variation.png            0.1.5  sum of squared increments: Wiener path vs smooth path
 
 Run from the repository root:
   python code/00-toolbox/0.1_taylor_figures.py
