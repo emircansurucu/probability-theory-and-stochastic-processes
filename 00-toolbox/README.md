@@ -9,7 +9,7 @@ Bu modül tek başına bir ders değil; sonraki modüllerde ihtiyaç duyulan ara
 ## Başlıklar
 
 - [0.1 Series ve Taylor/Maclaurin expansion, tek ve iki değişkenli](0.1-taylor-series/)
-- 0.2 Integration tools: Gaussian integral, Gamma function, change of variables
+- [0.2 Integration tools: change of variables, Gaussian integral, Gamma function](0.2-integration-tools/)
 - 0.3 Logarithm ve bit
 - 0.4 Linear algebra: eigenvalue, symmetric/Hermitian matrix, positive semi-definite, SVD
 - 0.5 Fourier transform, convolution, Dirac delta
