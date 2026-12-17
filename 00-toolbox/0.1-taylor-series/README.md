@@ -9,7 +9,7 @@ Bu ders için iki sebeple gerekli. Birincisi, olasılıkta birçok sonuç doğru
 ## Alt başlıklar
 
 - [0.1.1 Taylor series fikri: bir function'ı polynomial ile taklit etmek](0.1.1-taylor-series-idea.md)
-- 0.1.2 Önemli açılımlar ve olasılıkta nerede çıktıkları: e^x, geometric series, ln(1+x), binomial series
-- 0.1.3 Remainder term (kalan terim) ve big-O notation: hangi terim ne zaman atılabilir
-- 0.1.4 İki değişkenli Taylor: gradient ve Hessian
-- 0.1.5 Önizleme: Itô calculus'ta ikinci dereceden terim neden kalır
+- [0.1.2 Önemli açılımlar ve olasılıkta nerede çıktıkları](0.1.2-key-expansions.md): e^x, geometric series, ln(1+x), binomial series
+- [0.1.3 Remainder term (kalan terim) ve big-O notation: hangi terim ne zaman atılabilir](0.1.3-remainder-and-big-o.md)
+- [0.1.4 İki değişkenli Taylor: gradient ve Hessian](0.1.4-two-variable-taylor.md)
+- [0.1.5 Önizleme: Itô calculus'ta ikinci dereceden terim neden kalır](0.1.5-ito-preview.md)
