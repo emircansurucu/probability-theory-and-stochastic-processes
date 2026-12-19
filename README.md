@@ -70,13 +70,13 @@ Modül 14.8 için hocanın araştırma alanındaki makaleler:
 
 ### [Modül 1 — Foundations of probability (olasılığın temeli)](01-foundations-of-probability/)
 
-- [ ] 1.1 Experiment, outcome, event, sample space (deney, sonuç, olay, örnek uzayı); event bir subset (alt küme) [H 3 Eki]
-- [ ] 1.2 Frequentist ve Bayesian interpretation (frekansçı ve Bayesçi yorum) [P Bl.1] [+]
-- [ ] 1.3 Kolmogorov axioms (aksiyomlar): complement (tümleyen), P(∅) = 0, inclusion–exclusion (içerme-dışlama) [H 10 Eki, H tahta]
-- [ ] 1.4 Countable ve uncountable infinity (sayılabilir ve sayılamaz sonsuzluk), σ-algebra (σ-cebiri), probability space (olasılık uzayı) (Ω, F, P), non-measurable sets (ölçülemeyen kümeler); continuous bir değişkende neden P(X = a) = 0 [H 3 Eki, 10 Eki] [+]
-- [ ] 1.5 Conditional probability (koşullu olasılık) ve independence (bağımsızlık) [H 17 Eki]
-- [ ] 1.6 Law of total probability (toplam olasılık) ve Bayes' theorem: prior, likelihood (olabilirlik), posterior; base-rate fallacy (taban oranı yanılgısı), precision/recall [H 17 Eki, 31 Eki]
-- [ ] 1.7 Bernoulli trials (Bernoulli denemeleri) [P Bl.3]
+- [x] [1.1 Experiment, outcome, event, sample space (deney, sonuç, olay, örnek uzayı); event bir subset (alt küme)](01-foundations-of-probability/1.1-sample-space-and-events/) [H 3 Eki]
+- [x] [1.2 Frequentist ve Bayesian interpretation (frekansçı ve Bayesçi yorum)](01-foundations-of-probability/1.2-interpretations/) [P Bl.1] [+]
+- [x] [1.3 Kolmogorov axioms (aksiyomlar): complement (tümleyen), P(∅) = 0, inclusion–exclusion (içerme-dışlama)](01-foundations-of-probability/1.3-kolmogorov-axioms/) [H 10 Eki, H tahta]
+- [x] [1.4 Countable ve uncountable infinity (sayılabilir ve sayılamaz sonsuzluk), σ-algebra (σ-cebiri), probability space (olasılık uzayı) (Ω, F, P), non-measurable sets (ölçülemeyen kümeler); continuous bir değişkende neden P(X = a) = 0](01-foundations-of-probability/1.4-sigma-algebra-and-probability-space/) [H 3 Eki, 10 Eki] [+]
+- [x] [1.5 Conditional probability (koşullu olasılık) ve independence (bağımsızlık)](01-foundations-of-probability/1.5-conditional-probability-and-independence/) [H 17 Eki]
+- [x] [1.6 Law of total probability (toplam olasılık) ve Bayes' theorem: prior, likelihood (olabilirlik), posterior; base-rate fallacy (taban oranı yanılgısı), precision/recall](01-foundations-of-probability/1.6-total-probability-and-bayes/) [H 17 Eki, 31 Eki]
+- [x] [1.7 Bernoulli trials (Bernoulli denemeleri)](01-foundations-of-probability/1.7-bernoulli-trials/) [P Bl.3]
 
 ### [Modül 2 — Random variables (rastgele değişkenler)](02-random-variables/)
 

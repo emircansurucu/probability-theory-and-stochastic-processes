@@ -19,3 +19,9 @@ Gereken paketler: `numpy`, `matplotlib`, `pillow`; alt başlıklardaki kısa do�
 | [00-toolbox/0.3_logarithm_figures.py](00-toolbox/0.3_logarithm_figures.py) | 0.3: ln'in içbükeyliği, surprisal ve binary entropy, büyüme hızları, küp içindeki top |
 | [00-toolbox/0.4_linear_algebra_figures.py](00-toolbox/0.4_linear_algebra_figures.py) | 0.4: eigen doğrultuları, non-normal geçici büyüme, simetrik elips, quadratic form'lar, SVD düşük rank |
 | [00-toolbox/0.5_fourier_figures.py](00-toolbox/0.5_fourier_figures.py) | 0.5: Fourier çiftleri, sıfır dolgu, convolution animasyonu, uniform toplamlar, delta limitleri |
+
+## Modül 1
+
+| Kod | Ürettiği görseller |
+| --- | --- |
+| [01-foundations-of-probability/1_foundations_figures.py](01-foundations-of-probability/1_foundations_figures.py) | 1.1 subset toplamları mod 5; 1.2 frekans yakınsaması; 1.3 derangement limiti; 1.4 Cantor kümesi; 1.6 PPV ve yaygınlık, log-odds güncellemeleri; 1.7 binomial olasılıklar, en az bir başarı |

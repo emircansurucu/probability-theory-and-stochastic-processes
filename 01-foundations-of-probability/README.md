@@ -8,10 +8,10 @@ Hoca dersin ilk haftalarını neredeyse tamamen buna ayırdı, çünkü Kalman f
 
 ## Başlıklar
 
-- 1.1 Experiment, outcome, event, sample space
-- 1.2 Frequentist ve Bayesian interpretation
-- 1.3 Kolmogorov axioms
-- 1.4 Countable/uncountable infinity, σ-algebra, probability space
-- 1.5 Conditional probability ve independence
-- 1.6 Law of total probability ve Bayes' theorem
-- 1.7 Bernoulli trials
+- [1.1 Experiment, outcome, event, sample space](1.1-sample-space-and-events/README.md)
+- [1.2 Frequentist ve Bayesian interpretation](1.2-interpretations/README.md)
+- [1.3 Kolmogorov axioms](1.3-kolmogorov-axioms/README.md)
+- [1.4 Countable/uncountable infinity, σ-algebra, probability space](1.4-sigma-algebra-and-probability-space/README.md)
+- [1.5 Conditional probability ve independence](1.5-conditional-probability-and-independence/README.md)
+- [1.6 Law of total probability ve Bayes' theorem](1.6-total-probability-and-bayes/README.md)
+- [1.7 Bernoulli trials](1.7-bernoulli-trials/README.md)
