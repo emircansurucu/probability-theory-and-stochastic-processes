@@ -80,12 +80,12 @@ Modül 14.8 için hocanın araştırma alanındaki makaleler:
 
 ### [Modül 2 — Random variables (rastgele değişkenler)](02-random-variables/)
 
-- [ ] 2.1 Random variable bir function'dır (fonksiyon), X: Ω → ℝ; discrete, continuous, mixed (ayrık, sürekli, karışık) [H 10 Eki, H tahta]
-- [ ] 2.2 CDF, PMF, PDF ve özellikleri; "density" (yoğunluk) ve "mass" (kütle) kelimelerinin mekanikten gelişi [H 10 Eki]
-- [ ] 2.3 Function of a random variable, Y = g(X), ve Jacobian; normalizing flow modellerinin temeli [P Bl.5] [+]
-- [ ] 2.4 Expectation (beklenen değer), variance (varyans), raw ve central moments (ham ve merkezi momentler), skewness (çarpıklık), kurtosis (basıklık) [H 24 Eki, 5 Ara]
-- [ ] 2.5 Markov, Chebyshev ve Jensen inequalities (eşitsizlikler); Jensen, ELBO'nun türetilmesinde şart [+]
-- [ ] 2.6 Moment generating function (MGF, moment üreten fonksiyon) ve characteristic function (karakteristik fonksiyon) [H MGF, H 7 Kas]
+- [x] [2.1 Random variable bir function'dır (fonksiyon), X: Ω → ℝ; discrete, continuous, mixed (ayrık, sürekli, karışık)](02-random-variables/2.1-random-variable-as-function/) [H 10 Eki, H tahta]
+- [x] [2.2 CDF, PMF, PDF ve özellikleri; "density" (yoğunluk) ve "mass" (kütle) kelimelerinin mekanikten gelişi](02-random-variables/2.2-cdf-pmf-pdf/) [H 10 Eki]
+- [x] [2.3 Function of a random variable, Y = g(X), ve Jacobian; normalizing flow modellerinin temeli](02-random-variables/2.3-function-of-a-random-variable/) [P Bl.5] [+]
+- [x] [2.4 Expectation (beklenen değer), variance (varyans), raw ve central moments (ham ve merkezi momentler), skewness (çarpıklık), kurtosis (basıklık)](02-random-variables/2.4-expectation-and-moments/) [H 24 Eki, 5 Ara]
+- [x] [2.5 Markov, Chebyshev ve Jensen inequalities (eşitsizlikler); Jensen, ELBO'nun türetilmesinde şart](02-random-variables/2.5-inequalities/) [+]
+- [x] [2.6 Moment generating function (MGF, moment üreten fonksiyon) ve characteristic function (karakteristik fonksiyon)](02-random-variables/2.6-mgf-and-characteristic-function/) [H MGF, H 7 Kas]
 
 ### [Modül 3 — Distributions (dağılımlar) ve hikâyeleri](03-distributions/)
 
