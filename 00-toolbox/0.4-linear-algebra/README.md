@@ -1,16 +1,14 @@
-# 0.4 Linear algebra (lineer cebir)
+# 0.4 Lineer cebir
 
-Olasılık tek bir random variable (rastgele değişken) ile kalmıyor: bir lidar noktası üç koordinat, bir tracker'ın durumu konum ve hız, bir sinyalin $p+1$ ardışık örneği, bir sinir ağının milyonlarca parametresi. Bunların ortak davranışını covariance matrix (kovaryans matrisi) ve autocorrelation matrix (özilinti matrisi) özetliyor ve bu matrislerin özellikleri olasılıktan geliyor: simetrik (ya da Hermitian), positive semi-definite (pozitif yarı tanımlı). Hocanın 21 Kasım notunda bir dizi matrisin "autocorrelation matrisi olabilir mi?" diye kontrol edilmesi ve 28 Kasım notundaki subspace (altuzay) yöntemleri, SVD, PCA ve MUSIC bu başlığın araçlarıyla okunuyor.
+[← Matematik araçları](../README.md)
 
-Başlık dört adımda ilerliyor: önce bir matrisin "değiştirmediği doğrultular" olan eigenvector'lar (özvektör), sonra simetrik matrislerin bu doğrultuların birbirine dik olduğu özel dünyası, sonra olasılığın matrislere getirdiği pozitiflik koşulu, son olarak her matrise uygulanan singular value decomposition (tekil değer ayrışımı, SVD).
+Bir **matris**, içindeki sayılara göre bir girdi vektörünü başka bir vektöre dönüştürür. Bir oka uyguladığında uzunluğu, açısı ve hatta boyutu değişebilir. Bu bölümde, özellikle hangi yönlerin korunduğunu ve hangi yönlerde etkinin büyüyüp küçüldüğünü okuyacağız.
 
-**Etiketler:** [H 21 Kas, 28 Kas] · [H tahta] · `Hy` Bl.3, Bl.8 · [+]
+| Hatırlamak istediğin şey | Not |
+|---|---|
+| Hangi oklar aynı doğru üzerinde kalır? | [0.4.1 Özdeğer ve özvektör](0.4.1-eigenvalues.md) |
+| Bir matrisin dik ana doğrultuları ne zaman var? | [0.4.2 Simetrik ve Hermitsel matrisler](0.4.2-symmetric-and-hermitian.md) |
+| Kovaryans matrisi bir yönde negatif varyans verebilir mi? | [0.4.3 Pozitif yarı tanımlılık](0.4.3-positive-semi-definite.md) |
+| Kare olmayan bir matrisin en fazla büyüttüğü yönü nasıl bulurum? | [0.4.4 Tekil değer ayrışımı](0.4.4-svd.md) |
 
-## Alt başlıklar
-
-- [0.4.1 Eigenvalue ve eigenvector](0.4.1-eigenvalues.md): yönü değişmeyen vektörler, karakteristik polinom, kuvvetler ve kararlılık, non-normal matrislerde geçici büyüme
-- [0.4.2 Symmetric ve Hermitian matrisler](0.4.2-symmetric-and-hermitian.md): kompleks sayılar, reel eigenvalue'lar, dik eigenvector'lar, spectral decomposition
-- [0.4.3 Positive semi-definite matrisler](0.4.3-positive-semi-definite.md): quadratic form, testler, covariance neden PSD, hocanın matris kontrolleri
-- [0.4.4 Singular value decomposition](0.4.4-svd.md): döndür–ölçekle–döndür, düşük rank yaklaşımı, PCA, LoRA
-
-[← 0.3 Logarithm ve bit](../0.3-logarithm-and-bit/README.md) · [0.5 Fourier, convolution, delta →](../0.5-fourier-convolution-delta/README.md)
+[← Logaritma ve bit](../0.3-logarithm-and-bit/README.md) · [Fourier, konvolüsyon ve Dirac delta →](../0.5-fourier-convolution-delta/README.md)
